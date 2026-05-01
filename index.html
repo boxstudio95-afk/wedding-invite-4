@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>शुभविवाह</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin:0;
+  font-family: 'Tiro Devanagari Marathi', serif;
+  background:#fff;
+  text-align:center;
+  overflow-x:hidden;
+}
+
+/* SECTION BG */
+.section {
+  min-height:100vh;
+  padding:40px 20px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  background-size:cover;
+  background-position:center;
+}
+
+/* overlay */
+.overlay {
+  background: rgba(255,255,255,0.75);
+  padding:20px;
+  border-radius:15px;
+}
+
+/* TEXT */
+.small {
+  font-size:14px;
+}
+
+.big {
+  font-size:32px;
+  font-weight:bold;
+  color:#b30000;
+}
+
+.highlight {
+  font-size:24px;
+  font-weight:bold;
+  color:#d63384;
+}
+
+/* BUTTON */
+.btn {
+  margin-top:15px;
+  padding:10px 20px;
+  background:#ff5c5c;
+  color:white;
+  border-radius:25px;
+  text-decoration:none;
+}
+
+/* MUSIC */
+.music {
+  position:fixed;
+  bottom:20px;
+  left:20px;
+  background:#ff4081;
+  border:none;
+  color:white;
+  padding:15px;
+  border-radius:50%;
+}
+
+/* DIYA */
+.diya {
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  font-size:26px;
+  animation:float 3s infinite;
+}
+@keyframes float{
+  50%{transform:translateY(-10px);}
+}
+
+/* GALLERY */
+.gallery {
+  display:flex;
+  gap:10px;
+  overflow-x:auto;
+  padding:10px;
+}
+
+.gallery img {
+  height:160px;
+  border-radius:12px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- SECTION 1 -->
+<div class="section" style="background-image:url('BG1.jpg')">
+<div class="overlay">
+
+<p class="small">|| श्री गणेशाय नमः ||</p>
+
+<img src="ganpati.png" width="120">
+
+<h2 class="highlight">शुभविवाह सोहळा</h2>
+
+</div>
+</div>
+
+<!-- SECTION 2 -->
+<div class="section" style="background-image:url('BG2.jpg')">
+<div class="overlay">
+
+<p class="big">चि. मयुर</p>
+
+<p class="small">
+कै.ह.भ.प. महाद कोंडीबा बुचुडे पा. यांचे नातु <br>
+व सौ. कविता व श्री. दिलीप महादु बुचुडे पा. यांचे ज्येष्ठ चिरंजीव <br>
+रा. सावरदरी, ता. खेड, जि. पुणे.
+</p>
+
+</div>
+</div>
+
+<!-- SECTION 3 -->
+<div class="section" style="background-image:url('BG3.jpg')">
+<div class="overlay">
+
+<p class="big">चि.सौ.कां. अपेक्षा</p>
+
+<p class="small">
+कै. संजय रामचंद्र साळुंखे यांची कन्या <br>
+श्री. विजय रामचंद्र साळुंखे यांची पुतणी <br>
+रा. तळवडे, देवी इंद्रायणी, पुणे
+</p>
+
+</div>
+</div>
+
+<!-- SECTION 4 -->
+<div class="section" style="background-image:url('BG4.jpg')">
+<div class="overlay">
+
+<p>
+रविवार दि. <b>३/५/२०२६</b><br>
+सायं. ७ वा. १५ मि.<br>
+गोरज मुहूर्त
+</p>
+
+</div>
+</div>
+
+<!-- SECTION 5 -->
+<div class="section" style="background-image:url('BG6.jpg')">
+<div class="overlay">
+
+<h3>विवाहस्थळ</h3>
+
+<p><b>सप्तपदी लॉन्स</b><br>
+येलवाडी, देह, ता. खेड, जि. पुणे.</p>
+
+<a href="https://maps.app.goo.gl/NGH2DycPUBD2Z1iN9?g_st=ac" target="_blank" class="btn">
+📍 Map Location
+</a>
+
+</div>
+</div>
+
+<!-- GALLERY -->
+<div class="section" style="background:#fff">
+
+<h2>📸 Gallery</h2>
+
+<div class="gallery">
+  <img src="couple1.jpg">
+  <img src="couple2.jpg">
+  <img src="couple3.jpg">
+  <img src="couple4.jpg">
+</div>
+
+</div>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+<source src="music.mp3">
+</audio>
+
+<button class="music" onclick="toggleMusic()">🎵</button>
+
+<div class="diya">🪔</div>
+
+<script>
+function toggleMusic(){
+let m=document.getElementById("music");
+m.paused ? m.play() : m.pause();
+}
+</script>
+
+</body>
+</html>
